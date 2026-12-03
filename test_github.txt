@@ -1,0 +1,1 @@
+sprawdzenie poprawności konfiguracji githuba
